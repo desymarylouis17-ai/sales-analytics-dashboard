@@ -1,0 +1,501 @@
+order_id,date,category,product,region,quantity,unit_price,revenue
+1,2025-05-21,Books,Novel,North,4,115.49,461.96
+2,2025-10-30,Books,Novel,North,7,20.73,145.11
+3,2025-09-16,Electronics,Smartphone,South,10,18.14,181.4
+4,2025-08-18,Clothing,Shoes,South,10,142.7,1427.0
+5,2025-06-24,Electronics,Smartphone,West,5,81.96,409.8
+6,2025-07-14,Groceries,Rice,North,2,182.69,365.38
+7,2025-08-24,Groceries,Snacks,North,9,66.79,601.11
+8,2025-11-18,Furniture,Chair,East,10,443.3,4433.0
+9,2025-01-24,Groceries,Cooking Oil,North,4,387.67,1550.68
+10,2025-07-14,Electronics,Smartphone,North,5,229.44,1147.2
+11,2025-07-01,Groceries,Cooking Oil,East,4,336.74,1346.96
+12,2025-10-01,Books,Novel,South,4,85.88,343.52
+13,2025-12-17,Furniture,Sofa,South,6,422.21,2533.26
+14,2025-06-11,Electronics,Smartphone,North,7,137.53,962.71
+15,2025-12-02,Clothing,Jacket,South,8,200.84,1606.72
+16,2025-05-16,Books,Cookbook,South,3,127.08,381.24
+17,2025-10-26,Toys,Board Game,West,7,184.19,1289.33
+18,2025-01-25,Clothing,Shoes,North,2,80.66,161.32
+19,2025-07-17,Clothing,Shoes,North,7,299.96,2099.72
+20,2025-12-15,Furniture,Sofa,North,2,342.45,684.9
+21,2025-02-27,Toys,Board Game,East,5,220.21,1101.05
+22,2025-09-14,Furniture,Chair,East,3,256.3,768.9
+23,2025-03-20,Electronics,Laptop,South,6,382.44,2294.64
+24,2025-09-08,Toys,Puzzle,East,1,60.37,60.37
+25,2025-01-30,Groceries,Snacks,South,4,439.61,1758.44
+26,2025-02-05,Electronics,Headphones,West,9,384.09,3456.81
+27,2025-05-16,Clothing,Shoes,South,9,436.85,3931.65
+28,2025-06-09,Furniture,Table,South,7,497.6,3483.2
+29,2025-09-22,Books,Comic,West,8,64.9,519.2
+30,2025-01-11,Clothing,T-Shirt,East,10,279.19,2791.9
+31,2025-02-06,Toys,Action Figure,North,1,118.33,118.33
+32,2025-09-21,Electronics,Laptop,North,4,142.85,571.4
+33,2025-10-20,Furniture,Table,South,10,238.97,2389.7
+34,2025-02-18,Furniture,Bookshelf,South,2,331.2,662.4
+35,2025-08-28,Groceries,Beverages,West,1,338.32,338.32
+36,2025-07-26,Books,Novel,North,6,401.29,2407.74
+37,2025-04-08,Electronics,Smartphone,South,9,227.06,2043.54
+38,2025-08-25,Furniture,Table,East,4,437.87,1751.48
+39,2025-01-26,Electronics,Smartwatch,North,9,418.83,3769.47
+40,2025-07-28,Electronics,Smartphone,South,8,243.27,1946.16
+41,2025-07-14,Furniture,Chair,South,1,492.73,492.73
+42,2025-08-05,Groceries,Beverages,East,9,332.63,2993.67
+43,2025-06-01,Furniture,Table,South,4,484.51,1938.04
+44,2025-01-30,Toys,Puzzle,East,1,294.17,294.17
+45,2025-09-18,Toys,Action Figure,North,2,426.41,852.82
+46,2025-07-26,Electronics,Headphones,South,2,471.09,942.18
+47,2025-11-14,Toys,Action Figure,North,2,212.52,425.04
+48,2025-04-15,Toys,Board Game,East,6,123.15,738.9
+49,2025-08-23,Furniture,Table,East,6,464.86,2789.16
+50,2025-11-15,Electronics,Headphones,West,10,498.07,4980.7
+51,2025-03-09,Electronics,Smartphone,East,6,441.03,2646.18
+52,2025-03-22,Clothing,Jacket,East,8,417.7,3341.6
+53,2025-12-08,Books,Comic,North,9,153.19,1378.71
+54,2025-05-16,Books,Novel,South,2,445.41,890.82
+55,2025-05-25,Books,Textbook,East,10,109.26,1092.6
+56,2025-09-16,Groceries,Cooking Oil,East,8,129.31,1034.48
+57,2025-05-22,Electronics,Headphones,West,1,6.76,6.76
+58,2025-08-15,Clothing,Jacket,South,9,354.31,3188.79
+59,2025-02-08,Toys,Puzzle,North,3,275.07,825.21
+60,2025-03-07,Groceries,Cooking Oil,West,1,157.59,157.59
+61,2025-12-16,Electronics,Laptop,South,4,335.13,1340.52
+62,2025-05-02,Groceries,Beverages,South,3,488.22,1464.66
+63,2025-04-02,Clothing,Shoes,North,6,392.28,2353.68
+64,2025-03-23,Furniture,Table,East,2,194.36,388.72
+65,2025-04-13,Electronics,Smartwatch,South,8,178.08,1424.64
+66,2025-12-04,Clothing,Jeans,North,4,202.24,808.96
+67,2025-06-29,Groceries,Rice,East,9,202.84,1825.56
+68,2025-03-01,Toys,Board Game,North,5,93.39,466.95
+69,2025-11-02,Groceries,Rice,North,7,176.12,1232.84
+70,2025-07-17,Groceries,Beverages,North,10,99.09,990.9
+71,2025-09-24,Electronics,Smartwatch,North,9,344.99,3104.91
+72,2025-08-09,Books,Textbook,East,2,474.69,949.38
+73,2025-06-03,Groceries,Snacks,North,9,158.1,1422.9
+74,2025-12-23,Furniture,Sofa,West,5,279.43,1397.15
+75,2025-12-13,Clothing,Shoes,West,3,309.68,929.04
+76,2025-06-05,Groceries,Beverages,North,5,109.04,545.2
+77,2025-08-15,Toys,Board Game,West,8,339.44,2715.52
+78,2025-12-04,Toys,Remote Car,South,2,145.47,290.94
+79,2025-05-01,Books,Comic,North,5,116.2,581.0
+80,2025-01-24,Clothing,Jeans,North,4,492.05,1968.2
+81,2025-08-01,Toys,Puzzle,West,10,101.25,1012.5
+82,2025-07-24,Books,Cookbook,West,4,78.05,312.2
+83,2025-08-06,Books,Novel,North,4,92.06,368.24
+84,2025-10-13,Books,Cookbook,North,4,459.15,1836.6
+85,2025-08-26,Electronics,Smartwatch,South,9,494.01,4446.09
+86,2025-11-10,Toys,Board Game,West,9,216.24,1946.16
+87,2025-09-01,Toys,Remote Car,South,8,133.3,1066.4
+88,2025-11-17,Clothing,Jacket,West,4,140.93,563.72
+89,2025-05-20,Electronics,Laptop,South,6,163.26,979.56
+90,2025-03-19,Toys,Puzzle,South,4,194.6,778.4
+91,2025-08-01,Clothing,Jeans,North,7,168.79,1181.53
+92,2025-04-16,Furniture,Bookshelf,North,7,197.79,1384.53
+93,2025-09-02,Toys,Puzzle,West,1,471.66,471.66
+94,2025-10-03,Groceries,Beverages,West,9,400.93,3608.37
+95,2025-05-20,Clothing,Shoes,South,7,245.39,1717.73
+96,2025-03-26,Furniture,Sofa,West,8,460.17,3681.36
+97,2025-10-31,Toys,Puzzle,West,10,333.18,3331.8
+98,2025-08-25,Electronics,Smartwatch,South,3,29.89,89.67
+99,2025-08-21,Furniture,Sofa,South,6,172.06,1032.36
+100,2025-05-10,Furniture,Sofa,West,2,237.8,475.6
+101,2025-04-25,Books,Novel,East,2,391.71,783.42
+102,2025-05-07,Books,Novel,North,4,420.42,1681.68
+103,2025-03-06,Toys,Action Figure,South,8,336.38,2691.04
+104,2025-12-25,Toys,Action Figure,West,5,384.61,1923.05
+105,2025-06-09,Clothing,T-Shirt,South,2,291.45,582.9
+106,2025-04-12,Groceries,Beverages,West,2,298.09,596.18
+107,2025-12-23,Books,Textbook,North,5,425.9,2129.5
+108,2025-06-27,Toys,Puzzle,North,9,217.05,1953.45
+109,2025-01-07,Groceries,Rice,East,7,412.05,2884.35
+110,2025-11-22,Electronics,Smartwatch,East,8,355.12,2840.96
+111,2025-11-12,Furniture,Table,East,9,388.45,3496.05
+112,2025-06-15,Furniture,Bookshelf,East,4,416.21,1664.84
+113,2025-05-05,Electronics,Laptop,West,8,287.08,2296.64
+114,2025-01-15,Books,Cookbook,East,8,426.22,3409.76
+115,2025-07-01,Clothing,Shoes,South,5,173.47,867.35
+116,2025-09-22,Toys,Board Game,North,4,47.38,189.52
+117,2025-10-12,Books,Cookbook,West,4,346.85,1387.4
+118,2025-01-09,Books,Cookbook,West,2,150.65,301.3
+119,2025-12-06,Furniture,Table,East,10,187.67,1876.7
+120,2025-10-09,Toys,Board Game,West,6,179.15,1074.9
+121,2025-05-09,Furniture,Sofa,East,4,64.72,258.88
+122,2025-10-02,Clothing,Jacket,North,3,99.81,299.43
+123,2025-10-29,Books,Cookbook,East,9,300.41,2703.69
+124,2025-04-27,Electronics,Smartphone,East,6,93.82,562.92
+125,2025-01-24,Electronics,Smartphone,East,1,278.91,278.91
+126,2025-02-22,Books,Textbook,West,1,289.16,289.16
+127,2025-06-24,Furniture,Bookshelf,West,3,482.92,1448.76
+128,2025-02-03,Groceries,Beverages,North,7,248.41,1738.87
+129,2025-03-18,Toys,Puzzle,South,10,474.82,4748.2
+130,2025-10-13,Electronics,Smartphone,North,7,305.13,2135.91
+131,2025-08-19,Toys,Action Figure,West,8,152.19,1217.52
+132,2025-10-19,Toys,Remote Car,East,10,34.81,348.1
+133,2025-11-17,Books,Novel,South,4,136.0,544.0
+134,2025-03-30,Electronics,Smartphone,South,9,42.16,379.44
+135,2025-12-19,Electronics,Smartwatch,West,10,237.61,2376.1
+136,2025-12-28,Electronics,Smartphone,East,5,352.98,1764.9
+137,2025-05-16,Furniture,Chair,South,10,332.29,3322.9
+138,2025-10-06,Clothing,Shoes,North,4,325.58,1302.32
+139,2025-01-31,Groceries,Cooking Oil,North,3,397.35,1192.05
+140,2025-03-05,Toys,Board Game,West,8,345.9,2767.2
+141,2025-09-14,Books,Cookbook,East,9,249.43,2244.87
+142,2025-06-15,Electronics,Headphones,West,10,128.93,1289.3
+143,2025-12-11,Electronics,Smartphone,North,5,290.24,1451.2
+144,2025-05-23,Clothing,Shoes,West,3,498.49,1495.47
+145,2025-08-29,Furniture,Bookshelf,North,6,207.13,1242.78
+146,2025-06-18,Groceries,Rice,South,7,348.37,2438.59
+147,2025-08-21,Groceries,Beverages,North,2,160.69,321.38
+148,2025-09-21,Groceries,Rice,West,1,330.54,330.54
+149,2025-01-28,Toys,Remote Car,West,4,261.63,1046.52
+150,2025-01-27,Toys,Remote Car,West,4,137.19,548.76
+151,2025-12-24,Clothing,Jacket,West,8,65.11,520.88
+152,2025-06-09,Books,Textbook,South,9,11.77,105.93
+153,2025-02-28,Furniture,Chair,South,8,473.8,3790.4
+154,2025-05-30,Books,Textbook,West,9,354.18,3187.62
+155,2025-05-05,Furniture,Bookshelf,West,8,277.88,2223.04
+156,2025-02-05,Furniture,Table,South,5,387.47,1937.35
+157,2025-01-02,Furniture,Sofa,East,5,364.4,1822.0
+158,2025-08-17,Toys,Remote Car,South,9,244.75,2202.75
+159,2025-06-14,Groceries,Beverages,West,4,490.48,1961.92
+160,2025-07-30,Clothing,Shoes,South,1,162.5,162.5
+161,2025-12-06,Furniture,Bookshelf,West,3,250.19,750.57
+162,2025-02-21,Electronics,Smartphone,East,8,54.36,434.88
+163,2025-07-29,Furniture,Chair,South,3,42.04,126.12
+164,2025-11-29,Groceries,Snacks,West,2,426.62,853.24
+165,2025-11-17,Books,Cookbook,East,8,436.83,3494.64
+166,2025-11-20,Electronics,Headphones,South,5,498.73,2493.65
+167,2025-02-20,Books,Novel,West,2,224.62,449.24
+168,2025-01-24,Books,Comic,North,6,399.09,2394.54
+169,2025-08-09,Groceries,Snacks,East,3,125.88,377.64
+170,2025-03-31,Furniture,Table,South,2,306.7,613.4
+171,2025-10-26,Furniture,Table,West,3,119.93,359.79
+172,2025-05-11,Books,Comic,West,1,449.96,449.96
+173,2025-02-07,Furniture,Sofa,South,8,472.89,3783.12
+174,2025-12-20,Toys,Board Game,West,5,231.13,1155.65
+175,2025-09-05,Groceries,Cooking Oil,West,2,122.42,244.84
+176,2025-12-25,Toys,Board Game,East,5,15.86,79.3
+177,2025-01-05,Books,Cookbook,East,10,433.21,4332.1
+178,2025-05-27,Books,Novel,West,4,305.5,1222.0
+179,2025-11-14,Groceries,Cooking Oil,South,5,340.49,1702.45
+180,2025-11-18,Books,Textbook,North,1,157.92,157.92
+181,2025-03-09,Furniture,Chair,East,2,455.27,910.54
+182,2025-04-13,Groceries,Beverages,South,3,394.32,1182.96
+183,2025-05-12,Groceries,Snacks,South,8,483.86,3870.88
+184,2025-08-28,Groceries,Snacks,North,2,74.67,149.34
+185,2025-02-16,Clothing,Shoes,East,7,11.89,83.23
+186,2025-07-08,Toys,Puzzle,West,5,294.36,1471.8
+187,2025-12-12,Books,Comic,North,4,238.38,953.52
+188,2025-11-28,Toys,Board Game,South,2,319.52,639.04
+189,2025-03-01,Furniture,Sofa,West,3,27.45,82.35
+190,2025-03-01,Electronics,Laptop,West,2,121.23,242.46
+191,2025-08-21,Toys,Action Figure,West,6,336.89,2021.34
+192,2025-08-01,Books,Cookbook,South,2,417.68,835.36
+193,2025-01-17,Toys,Remote Car,East,6,112.55,675.3
+194,2025-02-20,Furniture,Table,East,6,274.51,1647.06
+195,2025-07-23,Books,Comic,North,5,98.96,494.8
+196,2025-12-06,Electronics,Smartwatch,North,4,322.64,1290.56
+197,2025-06-20,Toys,Puzzle,North,4,494.47,1977.88
+198,2025-10-11,Toys,Action Figure,North,4,295.26,1181.04
+199,2025-11-02,Clothing,Jacket,South,1,142.25,142.25
+200,2025-03-31,Clothing,Jeans,East,2,332.22,664.44
+201,2025-07-03,Electronics,Smartphone,North,4,296.48,1185.92
+202,2025-01-27,Electronics,Smartphone,East,3,372.15,1116.45
+203,2025-09-01,Toys,Puzzle,North,8,390.12,3120.96
+204,2025-09-15,Toys,Puzzle,West,4,472.98,1891.92
+205,2025-11-26,Electronics,Laptop,West,1,35.11,35.11
+206,2025-12-18,Furniture,Bookshelf,West,2,247.68,495.36
+207,2025-06-14,Furniture,Chair,North,10,78.43,784.3
+208,2025-07-15,Clothing,Jacket,East,10,267.63,2676.3
+209,2025-12-26,Furniture,Bookshelf,North,2,427.13,854.26
+210,2025-08-20,Books,Textbook,West,4,209.84,839.36
+211,2025-02-18,Furniture,Bookshelf,West,6,216.25,1297.5
+212,2025-03-20,Books,Comic,East,8,38.23,305.84
+213,2025-02-19,Electronics,Headphones,West,6,406.83,2440.98
+214,2025-12-10,Toys,Puzzle,East,2,208.35,416.7
+215,2025-05-28,Books,Cookbook,North,10,159.66,1596.6
+216,2025-12-03,Electronics,Smartphone,South,8,116.0,928.0
+217,2025-02-28,Electronics,Laptop,East,5,289.18,1445.9
+218,2025-01-15,Furniture,Chair,East,3,140.27,420.81
+219,2025-01-04,Groceries,Snacks,East,3,435.58,1306.74
+220,2025-03-14,Toys,Remote Car,North,1,50.42,50.42
+221,2025-08-03,Toys,Action Figure,West,8,173.74,1389.92
+222,2025-10-18,Groceries,Snacks,East,10,47.05,470.5
+223,2025-11-13,Electronics,Smartphone,South,1,338.61,338.61
+224,2025-09-06,Groceries,Beverages,West,10,223.81,2238.1
+225,2025-06-26,Groceries,Cooking Oil,North,7,59.89,419.23
+226,2025-01-24,Books,Cookbook,East,4,200.66,802.64
+227,2025-04-15,Toys,Puzzle,North,5,472.94,2364.7
+228,2025-06-17,Clothing,Jacket,East,2,8.83,17.66
+229,2025-03-08,Books,Cookbook,South,7,268.63,1880.41
+230,2025-07-23,Clothing,Jacket,North,1,220.93,220.93
+231,2025-10-22,Furniture,Chair,East,7,288.83,2021.81
+232,2025-02-28,Books,Cookbook,East,7,15.32,107.24
+233,2025-12-20,Groceries,Cooking Oil,West,6,48.62,291.72
+234,2025-10-29,Electronics,Smartphone,West,7,264.36,1850.52
+235,2025-04-24,Furniture,Sofa,East,6,390.66,2343.96
+236,2025-06-28,Electronics,Headphones,South,6,365.05,2190.3
+237,2025-02-22,Books,Textbook,South,3,131.7,395.1
+238,2025-04-01,Clothing,Jeans,North,8,234.66,1877.28
+239,2025-11-18,Toys,Remote Car,East,6,79.72,478.32
+240,2025-11-20,Electronics,Smartwatch,West,5,399.18,1995.9
+241,2025-09-17,Toys,Puzzle,East,2,158.65,317.3
+242,2025-07-08,Furniture,Chair,North,5,42.98,214.9
+243,2025-10-25,Electronics,Smartwatch,West,9,477.34,4296.06
+244,2025-10-20,Books,Novel,West,4,164.16,656.64
+245,2025-08-19,Furniture,Table,North,2,406.43,812.86
+246,2025-01-21,Groceries,Rice,South,4,355.27,1421.08
+247,2025-07-10,Furniture,Table,East,5,196.77,983.85
+248,2025-02-03,Groceries,Rice,East,6,51.78,310.68
+249,2025-05-10,Books,Cookbook,East,10,437.27,4372.7
+250,2025-06-29,Groceries,Rice,South,5,484.01,2420.05
+251,2025-11-01,Books,Cookbook,South,2,158.24,316.48
+252,2025-12-10,Furniture,Sofa,South,9,51.26,461.34
+253,2025-01-10,Books,Cookbook,East,6,157.89,947.34
+254,2025-04-09,Clothing,Jacket,West,4,499.99,1999.96
+255,2025-02-21,Clothing,T-Shirt,East,9,386.58,3479.22
+256,2025-11-13,Books,Novel,East,3,300.64,901.92
+257,2025-12-21,Clothing,Jeans,South,10,405.48,4054.8
+258,2025-07-30,Clothing,Shoes,North,6,339.8,2038.8
+259,2025-08-18,Clothing,Shoes,East,4,269.34,1077.36
+260,2025-07-08,Groceries,Beverages,South,10,492.3,4923.0
+261,2025-09-15,Furniture,Sofa,West,9,212.24,1910.16
+262,2025-05-09,Clothing,Jeans,South,1,322.38,322.38
+263,2025-05-26,Groceries,Rice,North,2,382.74,765.48
+264,2025-08-12,Groceries,Beverages,South,2,473.47,946.94
+265,2025-01-14,Clothing,Shoes,East,7,31.36,219.52
+266,2025-07-17,Toys,Board Game,South,2,190.58,381.16
+267,2025-11-29,Electronics,Laptop,North,6,396.73,2380.38
+268,2025-08-30,Clothing,T-Shirt,East,3,380.63,1141.89
+269,2025-02-10,Furniture,Bookshelf,North,1,131.68,131.68
+270,2025-05-28,Clothing,Shoes,North,4,154.07,616.28
+271,2025-11-24,Electronics,Smartphone,West,10,231.27,2312.7
+272,2025-11-20,Electronics,Smartwatch,North,9,289.65,2606.85
+273,2025-08-08,Books,Textbook,East,1,309.33,309.33
+274,2025-12-07,Clothing,Shoes,South,2,264.12,528.24
+275,2025-07-19,Groceries,Rice,North,8,26.55,212.4
+276,2025-01-09,Furniture,Sofa,East,6,395.32,2371.92
+277,2025-10-25,Groceries,Cooking Oil,North,6,71.04,426.24
+278,2025-12-17,Groceries,Snacks,South,8,490.51,3924.08
+279,2025-02-02,Furniture,Table,South,8,23.31,186.48
+280,2025-01-22,Clothing,T-Shirt,South,6,467.02,2802.12
+281,2025-05-10,Toys,Remote Car,West,1,377.88,377.88
+282,2025-01-25,Clothing,Jacket,East,6,140.24,841.44
+283,2025-08-14,Groceries,Beverages,West,7,172.82,1209.74
+284,2025-07-08,Clothing,Shoes,West,9,137.03,1233.27
+285,2025-08-09,Electronics,Smartwatch,North,10,497.57,4975.7
+286,2025-02-22,Clothing,Jacket,East,2,167.32,334.64
+287,2025-11-05,Groceries,Snacks,West,7,87.49,612.43
+288,2025-01-22,Furniture,Sofa,West,6,309.35,1856.1
+289,2025-02-08,Furniture,Sofa,North,7,184.84,1293.88
+290,2025-03-15,Books,Textbook,North,10,340.65,3406.5
+291,2025-02-04,Furniture,Chair,South,4,390.37,1561.48
+292,2025-10-18,Groceries,Snacks,West,1,304.52,304.52
+293,2025-07-10,Books,Cookbook,East,8,382.73,3061.84
+294,2025-07-23,Toys,Action Figure,East,6,326.53,1959.18
+295,2025-04-06,Clothing,T-Shirt,North,8,261.28,2090.24
+296,2025-05-14,Toys,Puzzle,East,8,111.21,889.68
+297,2025-04-13,Toys,Board Game,West,2,72.19,144.38
+298,2025-08-16,Electronics,Smartwatch,South,2,406.2,812.4
+299,2025-10-09,Groceries,Snacks,North,9,148.73,1338.57
+300,2025-07-05,Groceries,Cooking Oil,South,9,116.0,1044.0
+301,2025-09-10,Clothing,Jeans,South,1,183.64,183.64
+302,2025-10-10,Toys,Board Game,West,3,307.91,923.73
+303,2025-07-23,Electronics,Headphones,East,8,265.22,2121.76
+304,2025-06-12,Furniture,Chair,South,2,227.74,455.48
+305,2025-10-10,Books,Comic,South,10,95.07,950.7
+306,2025-03-05,Clothing,Shoes,North,9,80.74,726.66
+307,2025-12-30,Clothing,Jeans,East,4,176.28,705.12
+308,2025-05-09,Toys,Board Game,North,4,319.35,1277.4
+309,2025-11-17,Toys,Board Game,South,5,309.14,1545.7
+310,2025-03-29,Electronics,Smartphone,South,10,361.71,3617.1
+311,2025-01-15,Toys,Board Game,North,2,27.5,55.0
+312,2025-10-20,Books,Comic,South,7,310.96,2176.72
+313,2025-11-25,Electronics,Smartwatch,East,5,244.06,1220.3
+314,2025-08-21,Books,Cookbook,East,2,345.86,691.72
+315,2025-09-05,Clothing,Shoes,West,8,105.99,847.92
+316,2025-06-13,Toys,Action Figure,East,6,487.81,2926.86
+317,2025-06-13,Clothing,Jacket,North,4,235.9,943.6
+318,2025-03-14,Groceries,Beverages,South,2,30.05,60.1
+319,2025-03-23,Furniture,Bookshelf,South,6,467.21,2803.26
+320,2025-03-23,Books,Comic,South,8,498.0,3984.0
+321,2025-09-12,Furniture,Bookshelf,East,1,49.57,49.57
+322,2025-04-21,Furniture,Bookshelf,South,10,179.68,1796.8
+323,2025-11-02,Electronics,Laptop,West,8,146.45,1171.6
+324,2025-03-10,Electronics,Headphones,West,5,365.12,1825.6
+325,2025-07-25,Furniture,Sofa,North,1,287.29,287.29
+326,2025-02-07,Clothing,Jacket,East,7,254.61,1782.27
+327,2025-03-07,Toys,Board Game,North,2,199.98,399.96
+328,2025-04-12,Groceries,Snacks,South,10,257.02,2570.2
+329,2025-01-20,Toys,Puzzle,North,3,358.23,1074.69
+330,2025-11-07,Furniture,Bookshelf,South,9,74.19,667.71
+331,2025-07-21,Toys,Board Game,South,10,370.96,3709.6
+332,2025-12-29,Groceries,Snacks,West,10,153.4,1534.0
+333,2025-12-11,Electronics,Laptop,East,2,490.05,980.1
+334,2025-11-02,Toys,Board Game,North,8,136.44,1091.52
+335,2025-10-26,Books,Textbook,North,8,89.4,715.2
+336,2025-12-15,Books,Cookbook,South,4,20.63,82.52
+337,2025-01-10,Books,Novel,South,8,160.28,1282.24
+338,2025-07-30,Clothing,Shoes,South,9,388.61,3497.49
+339,2025-09-23,Furniture,Chair,South,4,282.64,1130.56
+340,2025-06-10,Books,Cookbook,West,3,232.53,697.59
+341,2025-12-13,Toys,Board Game,East,5,306.99,1534.95
+342,2025-10-13,Clothing,Jeans,East,5,116.31,581.55
+343,2025-12-20,Groceries,Snacks,South,8,161.94,1295.52
+344,2025-03-04,Groceries,Snacks,East,10,339.93,3399.3
+345,2025-03-16,Furniture,Bookshelf,East,5,25.82,129.1
+346,2025-08-15,Books,Novel,East,5,374.93,1874.65
+347,2025-10-15,Clothing,Jeans,East,5,72.95,364.75
+348,2025-01-26,Toys,Action Figure,South,9,116.71,1050.39
+349,2025-07-31,Clothing,T-Shirt,North,6,360.09,2160.54
+350,2025-10-09,Electronics,Smartphone,North,3,206.42,619.26
+351,2025-05-28,Furniture,Bookshelf,South,6,146.28,877.68
+352,2025-10-01,Electronics,Headphones,South,1,457.05,457.05
+353,2025-01-19,Clothing,Shoes,South,7,395.04,2765.28
+354,2025-01-05,Clothing,Jacket,North,5,286.14,1430.7
+355,2025-08-21,Electronics,Laptop,East,9,264.54,2380.86
+356,2025-04-09,Clothing,Shoes,East,2,168.69,337.38
+357,2025-04-06,Books,Cookbook,East,1,369.63,369.63
+358,2025-11-09,Groceries,Cooking Oil,South,7,414.36,2900.52
+359,2025-07-25,Toys,Board Game,North,2,96.47,192.94
+360,2025-05-08,Clothing,Shoes,East,1,134.09,134.09
+361,2025-06-18,Clothing,Shoes,East,5,293.32,1466.6
+362,2025-12-01,Toys,Puzzle,East,6,347.92,2087.52
+363,2025-06-07,Electronics,Headphones,West,3,205.68,617.04
+364,2025-11-24,Toys,Board Game,North,5,186.93,934.65
+365,2025-09-02,Clothing,Jeans,South,3,230.21,690.63
+366,2025-12-26,Toys,Board Game,West,9,456.83,4111.47
+367,2025-12-15,Toys,Action Figure,South,10,437.2,4372.0
+368,2025-02-09,Electronics,Smartwatch,East,10,60.54,605.4
+369,2025-03-26,Toys,Action Figure,South,6,427.97,2567.82
+370,2025-10-26,Furniture,Chair,South,8,50.02,400.16
+371,2025-08-21,Toys,Remote Car,North,3,259.06,777.18
+372,2025-12-11,Furniture,Chair,West,5,363.02,1815.1
+373,2025-04-22,Furniture,Sofa,North,10,41.15,411.5
+374,2025-10-05,Furniture,Sofa,North,1,467.62,467.62
+375,2025-05-27,Electronics,Smartwatch,North,7,94.09,658.63
+376,2025-07-15,Clothing,Shoes,East,8,435.46,3483.68
+377,2025-12-16,Furniture,Bookshelf,North,9,70.83,637.47
+378,2025-10-03,Groceries,Rice,South,7,266.78,1867.46
+379,2025-01-12,Books,Textbook,North,5,234.19,1170.95
+380,2025-04-28,Books,Cookbook,West,4,233.01,932.04
+381,2025-02-27,Clothing,Jacket,South,1,405.69,405.69
+382,2025-04-16,Furniture,Chair,South,2,54.94,109.88
+383,2025-05-06,Electronics,Smartwatch,North,1,204.12,204.12
+384,2025-03-13,Clothing,Jeans,North,9,496.77,4470.93
+385,2025-05-02,Clothing,Jacket,East,5,438.75,2193.75
+386,2025-06-03,Books,Textbook,West,5,35.17,175.85
+387,2025-10-12,Toys,Action Figure,West,8,28.21,225.68
+388,2025-12-23,Groceries,Beverages,East,7,207.09,1449.63
+389,2025-10-03,Groceries,Beverages,South,8,124.28,994.24
+390,2025-08-26,Clothing,Jacket,South,1,283.38,283.38
+391,2025-05-05,Furniture,Table,West,5,105.65,528.25
+392,2025-07-09,Books,Novel,West,2,270.14,540.28
+393,2025-07-13,Clothing,T-Shirt,East,10,303.45,3034.5
+394,2025-09-03,Electronics,Smartphone,South,4,435.39,1741.56
+395,2025-04-19,Groceries,Snacks,North,4,481.23,1924.92
+396,2025-12-23,Electronics,Smartwatch,South,10,353.37,3533.7
+397,2025-05-25,Furniture,Table,East,7,235.79,1650.53
+398,2025-05-14,Books,Comic,East,6,258.84,1553.04
+399,2025-08-29,Furniture,Bookshelf,North,6,457.59,2745.54
+400,2025-01-24,Groceries,Snacks,West,10,432.72,4327.2
+401,2025-05-14,Books,Textbook,North,9,467.71,4209.39
+402,2025-03-20,Toys,Remote Car,East,4,168.28,673.12
+403,2025-10-09,Furniture,Table,West,6,132.38,794.28
+404,2025-03-28,Furniture,Bookshelf,West,6,88.79,532.74
+405,2025-10-05,Books,Cookbook,South,1,264.35,264.35
+406,2025-07-31,Electronics,Headphones,North,3,422.06,1266.18
+407,2025-01-05,Clothing,T-Shirt,South,4,255.34,1021.36
+408,2025-12-04,Groceries,Rice,West,8,12.79,102.32
+409,2025-01-09,Toys,Remote Car,North,9,362.49,3262.41
+410,2025-09-15,Toys,Board Game,North,7,404.05,2828.35
+411,2025-09-26,Clothing,T-Shirt,North,3,124.28,372.84
+412,2025-05-17,Toys,Board Game,East,7,44.11,308.77
+413,2025-12-23,Furniture,Bookshelf,South,4,153.49,613.96
+414,2025-07-27,Electronics,Headphones,North,7,191.7,1341.9
+415,2025-12-26,Furniture,Chair,North,3,45.93,137.79
+416,2025-09-28,Furniture,Sofa,North,1,118.73,118.73
+417,2025-01-24,Books,Cookbook,East,2,343.79,687.58
+418,2025-06-11,Groceries,Rice,South,1,480.93,480.93
+419,2025-02-09,Toys,Action Figure,West,5,85.41,427.05
+420,2025-07-16,Clothing,Shoes,East,3,396.3,1188.9
+421,2025-01-28,Books,Novel,East,2,221.36,442.72
+422,2025-06-17,Electronics,Laptop,West,1,318.89,318.89
+423,2025-07-02,Furniture,Bookshelf,South,9,470.87,4237.83
+424,2025-02-13,Furniture,Table,West,10,151.21,1512.1
+425,2025-05-18,Clothing,T-Shirt,North,3,193.1,579.3
+426,2025-06-12,Books,Textbook,West,6,57.74,346.44
+427,2025-07-04,Electronics,Laptop,West,5,55.6,278.0
+428,2025-08-18,Electronics,Smartphone,West,9,279.6,2516.4
+429,2025-02-15,Furniture,Chair,North,6,279.34,1676.04
+430,2025-01-07,Toys,Board Game,West,5,209.84,1049.2
+431,2025-12-17,Electronics,Smartphone,South,7,88.9,622.3
+432,2025-09-10,Groceries,Snacks,East,3,36.32,108.96
+433,2025-06-03,Furniture,Sofa,West,8,392.42,3139.36
+434,2025-11-17,Groceries,Snacks,South,8,298.93,2391.44
+435,2025-03-11,Clothing,Shoes,North,5,8.35,41.75
+436,2025-06-18,Furniture,Sofa,West,8,170.69,1365.52
+437,2025-06-14,Books,Textbook,East,10,473.9,4739.0
+438,2025-04-01,Clothing,Shoes,East,7,484.52,3391.64
+439,2025-06-16,Groceries,Beverages,South,7,143.75,1006.25
+440,2025-10-16,Furniture,Sofa,North,4,298.15,1192.6
+441,2025-08-25,Toys,Action Figure,North,4,222.04,888.16
+442,2025-12-11,Groceries,Rice,West,8,73.89,591.12
+443,2025-12-04,Groceries,Cooking Oil,East,3,359.04,1077.12
+444,2025-11-03,Furniture,Chair,West,8,293.21,2345.68
+445,2025-07-04,Toys,Remote Car,North,9,298.94,2690.46
+446,2025-12-03,Electronics,Headphones,South,6,87.34,524.04
+447,2025-06-19,Toys,Puzzle,West,7,57.44,402.08
+448,2025-09-19,Electronics,Laptop,South,9,281.21,2530.89
+449,2025-07-11,Books,Textbook,West,7,234.22,1639.54
+450,2025-01-13,Books,Textbook,East,8,56.75,454.0
+451,2025-03-14,Furniture,Chair,North,6,159.39,956.34
+452,2025-06-28,Furniture,Table,West,8,53.32,426.56
+453,2025-02-04,Books,Cookbook,East,5,27.12,135.6
+454,2025-06-25,Books,Novel,North,2,340.18,680.36
+455,2025-10-10,Clothing,Jeans,South,3,168.84,506.52
+456,2025-07-27,Furniture,Bookshelf,South,3,97.26,291.78
+457,2025-01-15,Books,Cookbook,West,10,442.13,4421.3
+458,2025-01-03,Furniture,Bookshelf,West,4,106.86,427.44
+459,2025-10-02,Books,Novel,North,3,186.07,558.21
+460,2025-05-15,Clothing,Shoes,North,8,266.22,2129.76
+461,2025-11-09,Books,Comic,West,7,295.57,2068.99
+462,2025-11-13,Groceries,Snacks,West,3,407.8,1223.4
+463,2025-12-11,Books,Comic,North,3,160.03,480.09
+464,2025-04-04,Clothing,Jacket,North,6,348.25,2089.5
+465,2025-11-02,Toys,Remote Car,West,3,289.53,868.59
+466,2025-11-22,Furniture,Table,West,9,348.25,3134.25
+467,2025-09-08,Books,Textbook,South,5,74.45,372.25
+468,2025-07-03,Groceries,Beverages,North,1,244.88,244.88
+469,2025-07-29,Clothing,Shoes,West,8,210.74,1685.92
+470,2025-02-12,Furniture,Bookshelf,South,10,20.28,202.8
+471,2025-05-21,Clothing,Jacket,North,4,271.12,1084.48
+472,2025-10-09,Clothing,Shoes,West,9,61.04,549.36
+473,2025-10-05,Electronics,Laptop,East,1,381.2,381.2
+474,2025-02-22,Furniture,Table,West,4,152.37,609.48
+475,2025-06-28,Electronics,Smartwatch,East,2,222.34,444.68
+476,2025-10-29,Electronics,Smartphone,South,6,431.22,2587.32
+477,2025-11-12,Toys,Remote Car,South,3,393.5,1180.5
+478,2025-09-30,Clothing,T-Shirt,East,5,300.44,1502.2
+479,2025-05-29,Clothing,Jacket,East,10,137.33,1373.3
+480,2025-07-30,Toys,Puzzle,South,1,496.28,496.28
+481,2025-05-08,Books,Textbook,South,3,357.14,1071.42
+482,2025-03-14,Clothing,Shoes,West,10,318.04,3180.4
+483,2025-08-20,Books,Cookbook,West,2,318.65,637.3
+484,2025-12-22,Electronics,Smartwatch,East,6,230.07,1380.42
+485,2025-02-17,Furniture,Sofa,North,8,319.25,2554.0
+486,2025-10-01,Books,Comic,North,7,112.83,789.81
+487,2025-05-18,Furniture,Table,West,6,415.03,2490.18
+488,2025-06-25,Groceries,Cooking Oil,West,1,27.74,27.74
+489,2025-03-05,Books,Cookbook,North,3,223.44,670.32
+490,2025-12-19,Electronics,Smartwatch,South,3,441.66,1324.98
+491,2025-02-17,Groceries,Cooking Oil,East,6,128.94,773.64
+492,2025-07-22,Groceries,Cooking Oil,North,5,364.36,1821.8
+493,2025-12-27,Clothing,Shoes,North,2,5.54,11.08
+494,2025-10-31,Furniture,Chair,South,4,262.12,1048.48
+495,2025-12-23,Furniture,Chair,North,6,409.47,2456.82
+496,2025-02-06,Furniture,Table,West,4,194.62,778.48
+497,2025-06-10,Books,Novel,North,6,441.09,2646.54
+498,2025-11-25,Clothing,Shoes,South,3,38.86,116.58
+499,2025-08-14,Toys,Puzzle,South,6,362.6,2175.6
+500,2025-11-12,Books,Textbook,West,8,430.68,3445.44

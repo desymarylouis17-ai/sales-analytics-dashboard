@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sales Analytics Dashboard</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 30px;
+      color: #2b2d42;
+    }
+    h1 { text-align: center; margin-bottom: 5px; }
+    p.subtitle { text-align: center; color: #6c757d; margin-top: 0; margin-bottom: 30px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+      max-width: 1000px;
+      margin: 0 auto 30px auto;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 18px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    .card .value { font-size: 1.3rem; font-weight: 700; color: #4C72B0; white-space: nowrap; }
+    .card .label { font-size: 0.85rem; color: #6c757d; margin-top: 4px; }
+    .charts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .chart-box {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    .chart-box img { max-width: 100%; height: auto; border-radius: 6px; }
+    footer { text-align: center; margin-top: 30px; color: #adb5bd; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+
+  <h1>Sales Analytics Dashboard</h1>
+  <p class="subtitle">Data analysis built with Pandas + Matplotlib, served via Flask</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="value">Rs {{ total_revenue }}</div>
+      <div class="label">Total Revenue</div>
+    </div>
+    <div class="card">
+      <div class="value">{{ total_orders }}</div>
+      <div class="label">Total Orders</div>
+    </div>
+    <div class="card">
+      <div class="value">Rs {{ avg_order_value }}</div>
+      <div class="label">Avg Order Value</div>
+    </div>
+    <div class="card">
+      <div class="value">{{ top_category }}</div>
+      <div class="label">Top Category</div>
+    </div>
+    <div class="card">
+      <div class="value">{{ top_region }}</div>
+      <div class="label">Top Region</div>
+    </div>
+  </div>
+
+  <div class="charts">
+    <div class="chart-box">
+      <img src="data:image/png;base64,{{ category_chart }}" alt="Revenue by Category">
+    </div>
+    <div class="chart-box">
+      <img src="data:image/png;base64,{{ trend_chart }}" alt="Monthly Revenue Trend">
+    </div>
+    <div class="chart-box">
+      <img src="data:image/png;base64,{{ region_chart }}" alt="Revenue Share by Region">
+    </div>
+    <div class="chart-box">
+      <img src="data:image/png;base64,{{ heatmap_chart }}" alt="Category vs Region Heatmap">
+    </div>
+  </div>
+
+  <footer>Built with Flask, Pandas &amp; Matplotlib</footer>
+
+</body>
+</html>
